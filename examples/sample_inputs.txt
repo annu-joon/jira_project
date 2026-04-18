@@ -1,0 +1,9 @@
+The login API fails intermittently when the user enters a wrong password, returning a 500 error instead of 401.
+
+We need to add an export to CSV button on the user reports page so that admins can download the data easily.
+
+The mobile app crashes on the startup screen for iOS 15 users after the latest update v2.4.
+
+Setup AWS S3 bucket for the new file upload feature and ensure it has proper IAM roles attached.
+
+When I try to checkout with a credit card, the loading spinner just stays on screen forever and doesn't process the transaction.
